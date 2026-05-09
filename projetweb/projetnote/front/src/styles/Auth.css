@@ -1,0 +1,118 @@
+/* Design Global - Gradient Background */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #FFC49F 0%, #FFB380 15%, #87CEEB 85%, #4A90E2 100%);
+  color: #333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card Design - Moderne et Arrondie */
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 30px;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: visible;
+}
+
+.auth-card h1 {
+  margin: 0 0 30px;
+  text-align: center;
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs and textareas */
+input, textarea, select {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 12px 0;
+  background: #f5f5f5;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 12px;
+  color: #333;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  font-family: 'Segoe UI', sans-serif;
+  transition: all 0.3s ease;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #999;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #4A90E2;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px 20px;
+  margin-top: 16px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(74, 144, 226, 0.3);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(74, 144, 226, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Links */
+p {
+  margin: 20px 0 0;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+p a {
+  color: #4A90E2;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+p a:hover {
+  text-decoration: underline;
+}

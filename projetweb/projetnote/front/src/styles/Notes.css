@@ -1,0 +1,280 @@
+/* Page wrapper avec gradient */
+.page-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #FFC49F 0%, #FFB380 15%, #87CEEB 85%, #4A90E2 100%);
+  padding-bottom: 40px;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-bottom: 2px solid #4A90E2;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 700;
+  color: #4A90E2;
+  letter-spacing: 0.5px;
+}
+
+.logout-link {
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.logout-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(74, 144, 226, 0.3);
+}
+
+/* Container et layout */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.create-card {
+  margin-bottom: 30px;
+}
+
+/* Card pour ajouter une note */
+.add-note-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  margin-bottom: 20px;
+}
+
+.add-note-card h3 {
+  margin: 0 0 20px;
+  color: #333;
+  font-size: 20px;
+  text-align: center;
+}
+
+.add-note-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-note-card input,
+.add-note-card textarea,
+.add-note-card select {
+  width: 100%;
+  padding: 12px 14px;
+  background: #f5f5f5;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 10px;
+  color: #333;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.add-note-card input:focus,
+.add-note-card textarea:focus,
+.add-note-card select:focus {
+  border-color: #4A90E2;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.add-note-card textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.add-note-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-note-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(74, 144, 226, 0.3);
+}
+
+/* Notes Stack */
+.notes-stack {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Note Item - Carte de Note */
+.note-item {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+}
+
+.note-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.note-item h2 {
+  margin: 15px 0 10px;
+  color: #333;
+  font-size: 18px;
+  word-wrap: break-word;
+  flex-grow: 1;
+}
+
+.note-item p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  word-wrap: break-word;
+  flex-grow: 1;
+  margin-bottom: 15px;
+}
+
+/* Priority Tag */
+.priority-tag {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.priority-tag.basse {
+  background: #d4edda;
+  color: #155724;
+}
+
+.priority-tag.moyenne {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.priority-tag.haute {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Buttons dans la note */
+.btn-edit,
+.btn-delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  margin-left: 8px;
+  transition: all 0.2s ease;
+  padding: 4px;
+}
+
+.btn-edit:hover,
+.btn-delete:hover {
+  transform: scale(1.2);
+}
+
+/* Mode édition */
+.edit-mode {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.edit-mode input,
+.edit-mode textarea,
+.edit-mode select {
+  background: #f5f5f5;
+  border: 1.5px solid #e0e0e0;
+  color: #333;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.edit-mode textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-save,
+.btn-cancel {
+  flex: 1;
+  padding: 10px;
+  font-size: 13px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.btn-save {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+}
+
+.btn-save:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(34, 197, 94, 0.3);
+}
+
+.btn-cancel {
+  background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+}
+
+.btn-cancel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(100, 116, 139, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .notes-stack {
+    grid-template-columns: 1fr;
+  }
+  
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .brand {
+    font-size: 20px;
+  }
+}

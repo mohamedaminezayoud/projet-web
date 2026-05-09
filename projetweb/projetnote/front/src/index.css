@@ -1,0 +1,36 @@
+:root {
+  --primary-color: #4A90E2;
+  --primary-dark: #357ABD;
+  --success-color: #22c55e;
+  --danger-color: #ef4444;
+  --bg-gradient: linear-gradient(180deg, #FFC49F 0%, #FFB380 15%, #87CEEB 85%, #4A90E2 100%);
+  --card-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-gradient);
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
